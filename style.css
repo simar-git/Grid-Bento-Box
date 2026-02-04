@@ -1,0 +1,99 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+main {
+  height: 100%;
+  width: 100%;
+  background-color: darkgray;
+  display: grid;
+
+  place-items: center;
+  margin: 0;
+}
+
+section {
+  height: 90%;
+  width: 70%;
+  background-color: gray;
+  padding: 5px;
+  border-radius: 20px;
+
+  display: grid;
+  grid-template-rows: repeat(2, 1fr);
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-areas:
+    "one two two three"
+    "one four five five";
+  grid-gap: 5px;
+
+  overflow: hidden;
+  box-shadow: 0px 0px 50px black;
+}
+
+.card {
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.card .figure {
+  height: 100%;
+  width: 100%;
+  position: relative;
+}
+
+.bottom {
+  position: absolute;
+  height: 35%;
+  width: 100%;
+  background: linear-gradient(transparent, black);
+  bottom: -35%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: lightgray;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: x-large;
+  font-weight: 400;
+  transition: all 0.5s ease-in-out;
+}
+
+.card:hover .bottom {
+  bottom: 0;
+}
+
+.card img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.card--one {
+  grid-area: one;
+}
+
+.card--two {
+  grid-area: two;
+}
+
+.card--three {
+  grid-area: three;
+}
+
+.card--four {
+  grid-area: four;
+}
+
+.card--five {
+  grid-area: five;
+}
